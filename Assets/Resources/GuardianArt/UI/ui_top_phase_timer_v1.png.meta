@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 640314a27a9a1dc4886df8e70cc41280
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4349796661768105921
+    second: ui_top_phase_timer_v1_0
+  - first:
+      213: -3126185812374943032
+    second: ui_top_phase_timer_v1_1
+  - first:
+      213: -2694465720354772978
+    second: ui_top_phase_timer_v1_2
+  - first:
+      213: 4324558093517744745
+    second: ui_top_phase_timer_v1_3
+  - first:
+      213: -1354065897710155709
+    second: ui_top_phase_timer_v1_4
+  - first:
+      213: -3334540466628098751
+    second: ui_top_phase_timer_v1_5
+  - first:
+      213: 6094287969708490224
+    second: ui_top_phase_timer_v1_6
+  - first:
+      213: -2707055337430750737
+    second: ui_top_phase_timer_v1_7
+  - first:
+      213: -171147400351668229
+    second: ui_top_phase_timer_v1_8
+  - first:
+      213: -7880344436112619238
+    second: ui_top_phase_timer_v1_9
+  - first:
+      213: -5727922462737165579
+    second: ui_top_phase_timer_v1_10
+  - first:
+      213: -5725099485886038254
+    second: ui_top_phase_timer_v1_11
+  - first:
+      213: -6338769839874048083
+    second: ui_top_phase_timer_v1_12
+  - first:
+      213: -4192496008802329685
+    second: ui_top_phase_timer_v1_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 49
+        width: 2069
+        height: 619
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30d12a7bfa62a3c0800000000000000
+      internalID: -4349796661768105921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_1
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 644
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca868f119e8d94d0800000000000000
+      internalID: -3126185812374943032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_2
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 653
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0869c604b55b9ad0800000000000000
+      internalID: -2694465720354772978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 651
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a6aae6caae30c30800000000000000
+      internalID: 4324558093517744745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_4
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 622
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348048c7d34653de0800000000000000
+      internalID: -1354065897710155709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_5
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 625
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145877ddc1559b1d0800000000000000
+      internalID: -3334540466628098751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_6
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 618
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd39699e92439450800000000000000
+      internalID: 6094287969708490224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_7
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 626
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe96d11638b9e6ad0800000000000000
+      internalID: -2707055337430750737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_8
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 618
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7aecd9856ff9df0800000000000000
+      internalID: -171147400351668229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_9
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 616
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1908c9bc7463a290800000000000000
+      internalID: -7880344436112619238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_10
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f212933ed45280b0800000000000000
+      internalID: -5727922462737165579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_11
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 98
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fbdf7b95c5c80b0800000000000000
+      internalID: -5725099485886038254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_12
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 97
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daff8553a6a2808a0800000000000000
+      internalID: -6338769839874048083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_top_phase_timer_v1_13
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab1811c71341d5c0800000000000000
+      internalID: -4192496008802329685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_top_phase_timer_v1_0: -4349796661768105921
+      ui_top_phase_timer_v1_1: -3126185812374943032
+      ui_top_phase_timer_v1_10: -5727922462737165579
+      ui_top_phase_timer_v1_11: -5725099485886038254
+      ui_top_phase_timer_v1_12: -6338769839874048083
+      ui_top_phase_timer_v1_13: -4192496008802329685
+      ui_top_phase_timer_v1_2: -2694465720354772978
+      ui_top_phase_timer_v1_3: 4324558093517744745
+      ui_top_phase_timer_v1_4: -1354065897710155709
+      ui_top_phase_timer_v1_5: -3334540466628098751
+      ui_top_phase_timer_v1_6: 6094287969708490224
+      ui_top_phase_timer_v1_7: -2707055337430750737
+      ui_top_phase_timer_v1_8: -171147400351668229
+      ui_top_phase_timer_v1_9: -7880344436112619238
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "title_backdrop",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\01-title.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract the BACKGROUND ART as one clean full-bleed 16:9 game background. Preserve the illustrated hex continent on the right, four kingdoms, ocean, painted distant castle at lower left and moody navy negative space on the left. REMOVE ALL text, letters, logos, crown title ornament, menus, buttons, UI frames, compass letters and slogans. Reconstruct the erased areas as dark atmospheric ocean/clouds. Left 38% must remain calm and very dark for live menu text. This is ONLY scenery, no UI and absolutely no baked-in text."
+  },
+  {
+    "id": "map_backdrop",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract and extend ONLY the subtle dark navy cartographic backdrop into a clean full-bleed 16:9 background texture. REMOVE ALL hex tiles, maps with land masses, pieces, UI, text, borders, compass lettering and symbols. Keep only extremely subtle low-contrast atlas-paper texture, wispy dark blue clouds, faint faded geographical contour strokes, deep ink navy #0A1822. Even luminance, no bright central patch. A quiet background that will sit behind a dynamically rendered hex board. No interface, no readable writing."
+  },
+  {
+    "id": "panel_navy",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract/rebuild one EMPTY navy UI panel in the exact material style of the top-left action panel. ONE square 1024x1024 plate, fill almost entire canvas with 8 px transparent margin. Dark matte navy #142D3C interior, thin aged-brass double-line edge, small bevel-cut corners, no oversized ornaments. All interior completely empty, uniform subtly textured dark fill. Suitable for Unity 9-slice: decorative details confined to 40 px corners, horizontal/vertical edges straight. Real alpha outside corners. NO text, numbers, icons, scenery, shadow, labels, extra panels or checkerboard."
+  },
+  {
+    "id": "panel_parchment",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract/rebuild one EMPTY ivory parchment UI card in the exact material style of the right recruitment card. ONE square 1024x1024 plate, fills canvas with only 8 px transparent margin. Warm light ivory #E8DFC8, subtle paper grain, straight thin aged-brass and brown border, small 30px corner accents. No header separators or inner cards; completely blank center for live content. Suitable for Unity 9-slice: no features outside 40px corner/edge bands. Genuine alpha outside small clipped corners. NO text, numbers, icons, units, scenery, cards within card, mockup or checkerboard."
+  },
+  {
+    "id": "button_navy",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\01-title.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract and rebuild ONE empty menu button from the title screenshot. 3:1 landscape canvas, button fills canvas with 8 px transparent margin. Preserve navy matte center, fine brass double outline and small chamfered corners, clean high-end strategy UI. Remove ALL icon and text. Straight symmetric horizontal rectangle, transparent outside corners. Good for Unity 9-slice, uniform interior and straight border. No shadows outside bounds, no scene, no presentation backdrop or checkerboard."
+  },
+  {
+    "id": "resource_atlas",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract and rebuild exactly SEVEN resource symbols from top HUD as separate alpha sprites on ONE horizontal 7 equal-cell strip, as wide as needed: wood logs, wheat sheaf, stone blocks, iron ingots, open manuscript, gold influence sun seal, gold prestige laurel star. Exact left-to-right order. Evenly spaced centers at half of each equal cell, each sprite fits 70% cell width/height, aligned baseline, similar visual weight. Preserve hand-painted muted natural colors and matte brass as reference. Transparent alpha background. No text, numbers, frames, dividers, glow, backdrop or checkerboard. Objects must never touch each other or cell edges."
+  },
+  {
+    "id": "terrain_atlas",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract/rebuild modular map terrain art into ONE 3 columns by 2 rows sprite sheet, square cells on a 3:2 landscape canvas. Six equal square cells, top row left to right: dense green FOREST, golden WHEAT PLAINS, grey rocky MOUNTAIN QUARRY. Bottom row: timber IRON MINE entrance, mossy circular ANCIENT RUINS, a second neutral grass plains. Each cell is a FULL BLEED square terrain illustration with NO hex outline, NO gaps, NO board border; these textures will be clipped to mathematically perfect hexes by the game. Center principal terrain in 70% of each cell, texture extends to every cell edge. Match illustrated top-down miniature map paintings in source. NO buildings or troops except mine timber structure and ancient ruined stones. NO resource icons, labels, letters, flags, UI, coastlines, frames or shadows. Each tile visually distinct, a subtle grassy neutral base and consistent lighting. The six cells must be rigid equally sized grid with no padding."
+  },
+  {
+    "id": "unit_atlas",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract the THREE illustrated soldier miniatures from the recruitment cards, remove their cards/text and rebuild into one 3:1 alpha sprite strip with exactly three equal SQUARE cells. Left militia with spear and round shield, middle standing archer holding bow, right mounted armored knight. Same hand-painted style and proportions as source, full bodies and weapons. Clothes/cloth heraldry should be neutral warm silver-white so game can tint faction colors. Weapons steel, skin natural, horse brown. Each subject centered horizontally in its equal third, fits within 76% cell width and 86% cell height, bottom aligned. Genuine transparent background, clean silhouettes, no black halos. NO base discs, text, numbers, UI, cards, frame, landscape or checkerboard."
+  },
+  {
+    "id": "building_atlas",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract/rebuild settlement, city, fortress map buildings matching the illustrated miniature architecture in this screenshot into one 3:1 alpha sprite strip with THREE equally sized square cells. Left a small 3-house medieval settlement, center a compact elegant walled city of 5 towers, right a squat stone fortress with 4 defensive towers. Warm stone and ivory walls with neutral silver-white roofs/banner cloth (tint applied in game), gently elevated top-down view. Center each within equal third at 50% cell coordinates, each fits 76% cell width and 80% height, same perceived size, consistent lighting. Genuine transparent alpha. No ground, terrain tile, discs, shadows outside silhouette, labels, text, UI, crest, divider or checkerboard."
+  },
+  {
+    "id": "shield_atlas",
+    "ref": "C:\\Users\\User\\Documents\\ChatGPT\\전략 게임\\scene-concepts-2026-09-18\\07-recruitment.png",
+    "prompt": "Use case: background-extraction / production game asset. User explicitly requests separating the newly generated concept into usable game layers. Input is the exact concept art reference. Extract/rebuild four original royal faction shields into ONE 4:1 horizontal strip of four equal SQUARE cells. Left to right: teal shield silver tree, coral-red shield gold lion, royal blue shield silver fleur-de-lis, ochre-gold shield ivory sun. Simple matte brass edge and hand-painted heraldry, same style as reference UI. Each shield centered, occupies 70% cell width and 85% height. Genuine transparent alpha outside. NO text, numbers, ribbon labels, shadows outside silhouette, scenes, glow, divider or checkerboard."
+  }
+]

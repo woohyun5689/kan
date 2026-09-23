@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: b078bcab462f2ff408bb1389cb169311
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 455454158105139426
+    second: ui_command_icons_atlas_v1_0
+  - first:
+      213: 7709202673432429519
+    second: ui_command_icons_atlas_v1_1
+  - first:
+      213: 2866584022862717070
+    second: ui_command_icons_atlas_v1_2
+  - first:
+      213: 153096951235483126
+    second: ui_command_icons_atlas_v1_3
+  - first:
+      213: 5969308487714760074
+    second: ui_command_icons_atlas_v1_4
+  - first:
+      213: -4052987993749386419
+    second: ui_command_icons_atlas_v1_5
+  - first:
+      213: 605300318590625000
+    second: ui_command_icons_atlas_v1_6
+  - first:
+      213: -2387217386657006137
+    second: ui_command_icons_atlas_v1_7
+  - first:
+      213: -4411972037224786279
+    second: ui_command_icons_atlas_v1_8
+  - first:
+      213: -6062020492586272698
+    second: ui_command_icons_atlas_v1_9
+  - first:
+      213: 1220302443898011925
+    second: ui_command_icons_atlas_v1_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 264
+        width: 173
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8d459c429125600800000000000000
+      internalID: 455454158105139426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_1
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 132
+        width: 191
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc38e638cf69cfa60800000000000000
+      internalID: 7709202673432429519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_2
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 260
+        width: 217
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80ea812bf628c720800000000000000
+      internalID: 2866584022862717070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_3
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 112
+        width: 262
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f51692bdd8ef1200800000000000000
+      internalID: 153096951235483126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_4
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 261
+        width: 146
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8566fc517e37d250800000000000000
+      internalID: 5969308487714760074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_5
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 144
+        width: 311
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b05a1b4e4e0c7c0800000000000000
+      internalID: -4052987993749386419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_6
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 262
+        width: 152
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e46608ce65766800800000000000000
+      internalID: 605300318590625000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_7
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 134
+        width: 144
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd3ca25f66eeded0800000000000000
+      internalID: -2387217386657006137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_8
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 274
+        width: 159
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996924acec685c2c0800000000000000
+      internalID: -4411972037224786279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_9
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 63
+        width: 165
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648b14eda706fdba0800000000000000
+      internalID: -6062020492586272698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_command_icons_atlas_v1_10
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 276
+        width: 164
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51105177b926fe010800000000000000
+      internalID: 1220302443898011925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_command_icons_atlas_v1_0: 455454158105139426
+      ui_command_icons_atlas_v1_1: 7709202673432429519
+      ui_command_icons_atlas_v1_10: 1220302443898011925
+      ui_command_icons_atlas_v1_2: 2866584022862717070
+      ui_command_icons_atlas_v1_3: 153096951235483126
+      ui_command_icons_atlas_v1_4: 5969308487714760074
+      ui_command_icons_atlas_v1_5: -4052987993749386419
+      ui_command_icons_atlas_v1_6: 605300318590625000
+      ui_command_icons_atlas_v1_7: -2387217386657006137
+      ui_command_icons_atlas_v1_8: -4411972037224786279
+      ui_command_icons_atlas_v1_9: -6062020492586272698
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
